@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Brickwatch Search API](#brickwatch-search-api) | `/v2/brickwatch/search` | 2 | Search Brickwatch France in English and return set cards with the current price. |
-| [Brickwatch Set API](#brickwatch-set-api) | `/v2/brickwatch/set` | 2 | Read a Brickwatch set, including the current price, the Lego retail price, and retailer offers. |
+| [Brickwatch Search API](#brickwatch-search-api) | `/v2/brickwatch/search` | 200 | Search Brickwatch France in English and return set cards with the current price. |
+| [Brickwatch Set API](#brickwatch-set-api) | `/v2/brickwatch/set` | 200 | Read a Brickwatch set, including the current price, the Lego retail price, and retailer offers. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Search Brickwatch France in English and return set cards with the current price.
 
-`GET | POST https://api.piloterr.com/v2/brickwatch/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/brickwatch/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -187,7 +187,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Read a Brickwatch set, including the current price, the Lego retail price, and retailer offers.
 
-`GET | POST https://api.piloterr.com/v2/brickwatch/set` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/brickwatch/set` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -381,7 +381,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/brickwatch/search` **2**, `/v2/brickwatch/set` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/brickwatch/search` **200**, `/v2/brickwatch/set` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Brickwatch API return?
 
